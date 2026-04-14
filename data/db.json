@@ -1,0 +1,193 @@
+{
+  "sites": [
+    {
+      "id": "site_demo_1",
+      "siteUrl": "http://browser.site",
+      "siteName": "Browser Site",
+      "wordpressApiKey": "wp_demo_key_123",
+      "createdAt": "2026-03-31T05:48:02.134Z",
+      "updatedAt": "2026-03-31T06:24:03.421Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "u_dev_1",
+      "email": "developer@example.com",
+      "password": "demo123",
+      "displayName": "WP Developer",
+      "role": "developer",
+      "siteIds": [
+        "site_demo_1"
+      ]
+    },
+    {
+      "id": "u_client_1",
+      "email": "client@example.com",
+      "password": "wp_demo_key_123",
+      "displayName": "Client Reviewer",
+      "role": "client",
+      "siteIds": [
+        "site_demo_1"
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "id": "2MtWv3n0MU6-FtC4CgXER",
+      "siteUrl": "http://browser.site",
+      "pageUrl": "http://browser.site/my",
+      "postId": 9,
+      "postTitle": "my – browser",
+      "wpAdminEditUrl": "http://browser.site/wp-admin/post.php?post=9&action=edit",
+      "summary": "add address:aasas...",
+      "status": "pending",
+      "requestedBy": "Client Reviewer",
+      "assignedClientEmail": "client@example.com",
+      "createdAt": "2026-03-31T08:28:53.361Z",
+      "updatedAt": "2026-03-31T14:13:09.925Z",
+      "comments": [
+        {
+          "id": "JrAXjJVStsqKm2UdRWoGk",
+          "authorName": "Client Reviewer",
+          "authorEmail": "client@example.com",
+          "message": "add address:aasas...",
+          "createdAt": "2026-03-31T08:28:53.361Z"
+        },
+        {
+          "id": "AkzyI9WqTBypEEQAbkne8",
+          "authorName": "WP Developer",
+          "authorEmail": "developer@example.com",
+          "message": "check changes",
+          "createdAt": "2026-03-31T14:13:09.925Z"
+        }
+      ],
+      "elementFeedback": {
+        "selector": "main#wp--skip-link--target > div.wp-block-group.alignfull > div.entry-content.alignfull > div.wp-block-group.alignfull > div.wp-block-group.alignwide",
+        "textPreview": "Got questions? Feel free to reach out.\n\n\n\n\n\n\n\nTwitter\n\nFacebook\n\nInstagram\n\nPinterest",
+        "elementTag": "div",
+        "pageTitle": "my – browser",
+        "feedbackType": "change_requested"
+      }
+    },
+    {
+      "id": "Q-qVDsU1Ik5QkEGKM0g7T",
+      "siteUrl": "http://browser.site",
+      "pageUrl": "http://browser.site/my",
+      "postId": 9,
+      "postTitle": "my – browser",
+      "wpAdminEditUrl": "http://browser.site/wp-admin/post.php?post=9&action=edit",
+      "summary": "Fleurs is a  business. Based in the EU, our mission is not only to deliver stunning flower arrangements across but also foster knowledge and enthusiasm on the beautiful gift of nature: flowers.",
+      "status": "declined",
+      "requestedBy": "Client Reviewer",
+      "assignedClientEmail": "client@example.com",
+      "createdAt": "2026-03-31T08:27:42.786Z",
+      "updatedAt": "2026-03-31T08:27:42.786Z",
+      "comments": [
+        {
+          "id": "WDkSiGSz65CnS3NWAlgtJ",
+          "authorName": "Client Reviewer",
+          "authorEmail": "client@example.com",
+          "message": "Fleurs is a  business. Based in the EU, our mission is not only to deliver stunning flower arrangements across but also foster knowledge and enthusiasm on the beautiful gift of nature: flowers.",
+          "createdAt": "2026-03-31T08:27:42.786Z"
+        }
+      ],
+      "elementFeedback": {
+        "selector": "div.wp-block-group.alignfull > div.wp-block-group.alignwide > div.wp-block-group.is-vertical > div.wp-block-group.is-vertical > p.is-style-text-subtitle.is-style-text-subtitle--3",
+        "textPreview": "Fleurs is a flower delivery and subscription business. Based in the EU, our mission is not only to deliver stunning flower arrangements acro",
+        "elementTag": "p",
+        "pageTitle": "my – browser",
+        "feedbackType": "declined"
+      }
+    },
+    {
+      "id": "okRfM73QP3c83z4qpPvZj",
+      "siteUrl": "http://browser.site",
+      "pageUrl": "http://browser.site/my",
+      "postId": 9,
+      "postTitle": "my – browser",
+      "wpAdminEditUrl": "http://browser.site/wp-admin/post.php?post=9&action=edit",
+      "summary": "Held over a weekend, the event is structured around a series of exhibitions, workshops, and panel discussions. The exhibitions showcase a curated selection of photographs that tell compelling stories from various corners of the globe, each image accompanied by detailed narratives that provide context and deeper insight into the historical significance of the scenes depicted. These photographs are drawn from the archives of renowned photographers, as well as emerging talents, ensuring a blend of both classical and contemporary perspectives.",
+      "status": "approved",
+      "requestedBy": "Client Reviewer",
+      "assignedClientEmail": "client@example.com",
+      "createdAt": "2026-03-31T07:50:35.496Z",
+      "updatedAt": "2026-03-31T07:50:35.496Z",
+      "comments": [
+        {
+          "id": "X4wuXnaEFKSRqPQDkiQo7",
+          "authorName": "Client Reviewer",
+          "authorEmail": "client@example.com",
+          "message": "Held over a weekend, the event is structured around a series of exhibitions, workshops, and panel discussions. The exhibitions showcase a curated selection of photographs that tell compelling stories from various corners of the globe, each image accompanied by detailed narratives that provide context and deeper insight into the historical significance of the scenes depicted. These photographs are drawn from the archives of renowned photographers, as well as emerging talents, ensuring a blend of both classical and contemporary perspectives.",
+          "createdAt": "2026-03-31T07:50:35.496Z"
+        }
+      ],
+      "elementFeedback": {
+        "selector": "div.entry-content.alignfull > div.wp-block-group.alignfull > div.wp-block-columns.alignwide > div.wp-block-column.is-vertically-aligned-center > p.has-medium-font-size",
+        "textPreview": "Held over a weekend, the event is structured around a series of exhibitions, workshops, and panel discussions. The exhibitions showcase a cu",
+        "elementTag": "p",
+        "pageTitle": "my – browser",
+        "feedbackType": "approved"
+      }
+    },
+    {
+      "id": "qUCopF2rDEa6rYW_7j0YC",
+      "siteUrl": "http://browser.site",
+      "pageUrl": "http://browser.site",
+      "postId": 0,
+      "postTitle": "browser",
+      "wpAdminEditUrl": "http://browser.site/wp-admin/",
+      "summary": "change the text",
+      "status": "pending",
+      "requestedBy": "Client Reviewer",
+      "assignedClientEmail": "client@example.com",
+      "createdAt": "2026-03-31T07:29:24.903Z",
+      "updatedAt": "2026-03-31T07:32:06.658Z",
+      "comments": [
+        {
+          "id": "NjPv56j3ieUGSw7MyTqTA",
+          "authorName": "Client Reviewer",
+          "authorEmail": "client@example.com",
+          "message": "change the text",
+          "createdAt": "2026-03-31T07:29:24.903Z"
+        },
+        {
+          "id": "9hofqgPhSa3ybIuJf3OZy",
+          "authorName": "Client Reviewer",
+          "authorEmail": "client@example.com",
+          "message": "do change it",
+          "createdAt": "2026-03-31T07:32:06.659Z"
+        }
+      ],
+      "elementFeedback": {
+        "selector": "main#wp--skip-link--target > h1.wp-block-heading.has-text-align-left",
+        "textPreview": "Blog",
+        "elementTag": "h1",
+        "pageTitle": "browser",
+        "feedbackType": "change_requested"
+      }
+    },
+    {
+      "id": "chg_1",
+      "siteUrl": "http://browser.site",
+      "pageUrl": "http://browser.site/sample-page",
+      "postId": 3,
+      "postTitle": "Sample Page",
+      "wpAdminEditUrl": "http://browser.site/wp-admin/post.php?post=3&action=edit",
+      "summary": "Homepage hero heading updated and CTA text changed.",
+      "status": "pending",
+      "requestedBy": "WP Developer",
+      "assignedClientEmail": "client@example.com",
+      "createdAt": "2026-03-31T05:48:02.134Z",
+      "updatedAt": "2026-03-31T05:48:02.134Z",
+      "comments": [
+        {
+          "id": "hrrku4W2_3Jw9MsvFHD6_",
+          "authorName": "WP Developer",
+          "authorEmail": "developer@example.com",
+          "message": "Please review the updated hero copy.",
+          "createdAt": "2026-03-31T05:48:02.134Z"
+        }
+      ]
+    }
+  ]
+}
